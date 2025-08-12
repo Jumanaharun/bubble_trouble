@@ -1,0 +1,26 @@
+import 'package:flutter/material.dart';
+
+class MyBall extends StatelessWidget {
+
+  final double ballX;
+  final double ballY;
+
+  const MyBall({super.key, required this.ballX, required this.ballY});
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      
+      // 32 wrapped inside another container to control the alignment of the ball
+      alignment: Alignment(ballX, ballY),
+      
+      child: Container(
+        width: 20,
+        height: 20,
+        decoration: BoxDecoration(
+            shape: BoxShape.circle,color: Colors.brown
+        ),
+      ),
+    );;
+  }
+}
